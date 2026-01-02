@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickFormat - Clean Messy Text Instantly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <h1>QuickFormat</h1>
+                <button id="theme-toggle" class="icon-btn" title="Toggle Dark/Light Mode">
+                    🌙
+                </button>
+            </div>
+            <p>Paste messy text and clean it up with one click.</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <div class="section-header">
+                    <label for="input-text">Input Text</label>
+                    <span id="char-count">0 characters</span>
+                </div>
+                <textarea id="input-text" placeholder="Paste your messy text here... 
+- Extra   spaces
+-   Unnecessary line breaks
+
+1. Hyphenated bullets
+* Star bullets
+- Mixed bullets"></textarea>
+            </div>
+
+            <div class="controls">
+                <button id="format-btn" class="primary-btn">
+                    <span class="btn-text">Format Text</span>
+                    <span class="loader" hidden></span>
+                </button>
+                <button id="clear-btn" class="secondary-btn">Clear All</button>
+            </div>
+
+            <div class="output-section">
+                <div class="section-header">
+                    <label for="output-text">Formatted Output</label>
+                    <button id="copy-btn" class="icon-btn" title="Copy Output">
+                        Copy Output
+                    </button>
+                </div>
+                <textarea id="output-text" readonly placeholder="Your clean text will appear here..."></textarea>
+            </div>
+
+            <div class="history-section">
+                <div class="section-header">
+                    <label>Recent History</label>
+                    <button id="clear-history-btn" class="text-btn">Clear History</button>
+                </div>
+                <div id="history-list" class="history-list">
+                    <p class="empty-msg">No recent edits yet.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
